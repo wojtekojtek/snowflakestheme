@@ -1,5 +1,9 @@
 ## [Unreleased]
 
+### Maintenance
+
+- Add compatibility with Nextcloud 35
+
 ## 1.1.3 2024-12-07 Update NC server and make compatible
 
 ### Fixed
